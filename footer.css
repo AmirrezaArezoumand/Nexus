@@ -1,0 +1,135 @@
+.footer {
+    background: linear-gradient(135deg, var(--primary), var(--tertiary));
+    color: var(--light);
+    position: relative;
+    overflow: hidden;
+    padding: 40px 5%;
+
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 50px;
+    opacity: 0;
+    animation: fadeInUp 1s var(--ease-out) 0.5s forwards;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 280px;
+    transform: translateY(30px);
+    animation: slideInFromTop 0.8s var(--ease-out) forwards;
+}
+
+.footer-section:nth-child(1) {
+    animation-delay: 0.7s;
+}
+
+.footer-section:nth-child(2) {
+    animation-delay: 0.8s;
+}
+
+.footer-section:nth-child(3) {
+    animation-delay: 0.9s;
+}
+
+.footer-heading {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 15px;
+    text-align: justify;
+}
+
+.footer-heading::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--secondary);
+    transition: width 0.4s var(--ease-out);
+}
+
+.footer-section:hover .footer-heading::after {
+    width: 100px;
+}
+
+.social-links {
+    margin-block: 10px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    margin-right: 12px;
+    color: var(--light);
+    transition: all 0.4s var(--ease-out);
+    transform: translateY(0);
+}
+
+.social-links a:hover {
+    background: var(--secondary);
+    transform: translateY(-5px) rotate(10deg);
+    box-shadow: 0 8px 20px rgba(200, 74, 55, 0.4);
+}
+
+
+.contact-info {
+    list-style: none;
+}
+
+.contact-info li {
+
+    margin-bottom: 15px;
+}
+
+.contact-info i {
+    margin-right: 15px;
+    width: 20px;
+    color: var(--secondary);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    max-width: 1800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 992px) {
+
+
+    .footer-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+}
